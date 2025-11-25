@@ -1,0 +1,205 @@
+/* Base */
+body {
+    margin: 0;
+    font-family: system-ui, Arial;
+    background: #f4f4f4;
+    color: #333;
+}
+
+/* Navigation */
+nav {
+    background: linear-gradient(180deg,#0b0f14,#0f1112);
+    padding: 12px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 2px 8px rgba(2,6,23,0.4);
+}
+
+nav a {
+    color: #eee;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #ff6a6a;
+}
+
+.nav-left a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+/* Language selector */
+.lang-select {
+    background: #222;
+    color: #eee;
+    border: 1px solid #333;
+    padding: 6px 8px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.lang-buttons { display: flex; gap: 6px; align-items: center; }
+.lang-buttons { background: rgba(255,255,255,0.02); padding: 6px; border-radius: 10px; }
+.lang-btn {
+    background: transparent;
+    color: #eee;
+    border: 1px solid transparent;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+.lang-btn[aria-pressed="true"] {
+    background: #ff6a6a;
+    color: #111;
+    border-color: rgba(0,0,0,0.2);
+}
+.lang-btn:focus {
+    outline: 3px solid rgba(255,106,106,0.18);
+    outline-offset: 2px;
+}
+.lang-btn .vis { margin-left:6px; font-size:13px; }
+
+/* Card hover effect + reveal extra description */
+.card { transition: transform .18s ease, box-shadow .18s ease; }
+.card:hover { transform: translateY(-6px); box-shadow: 0 8px 22px rgba(0,0,0,0.18); }
+.card .more-desc { display: none; font-size:13px; color:#555; margin-top:8px; }
+.card:hover .more-desc { display: block; }
+
+.ext { font-size:12px; margin-left:6px; opacity:0.9; }
+
+/* Responsive nav: stack on small screens */
+@media (max-width: 620px) {
+    nav { flex-direction: column; align-items: stretch; gap: 10px; }
+    .nav-links { display:flex; flex-direction:column; gap:8px; align-items:flex-start; }
+    .nav-actions { align-self:flex-end; }
+}
+
+/* HERO section */
+.hero {
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(135deg,#1f2937,#111827);
+    color: #fff;
+}
+
+.hero h1 {
+    margin-bottom: 12px;
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.hero p {
+    font-size: 17px;
+    max-width: 780px;
+    margin: auto;
+    color: rgba(255,255,255,0.85);
+}
+
+.section-title {
+    margin: 60px auto 20px;
+    text-align: center;
+    font-size: 22px;
+    letter-spacing: 2px;
+    color: #777;
+}
+
+.models-section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card .card-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    background: linear-gradient(#aaa, #ddd);
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+    font-size: 18px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #ff5f5f;
+    color: white;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn:hover {
+    background: #ff3030;
+}
+    
+/* Map section */
+.map-section {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px 40px;
+}
+.map-section h2 { text-align:center; margin-bottom:12px; color:#777; }
+.map-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* 16:9 ratio */
+    height: 0;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    background: #fff;
+}
+.map-container iframe {
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    border:0;
+}
+
+/* Footer — compact, centered */
+.site-footer {
+    background: #0b0b0b;
+    color: #cfcfcf;
+    padding: 12px 14px;
+    margin-top: 40px;
+    text-align: center;
+    font-size: 14px;
+    border-top: 1px solid rgba(255,255,255,0.03);
+}

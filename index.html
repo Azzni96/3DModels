@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <title>My 3D Web Demos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<nav>
+    <div class="nav-left">
+        <a href="index.html"><span data-i18n="nav.home">HOME</span></a>
+    </div>
+
+    <div class="nav-actions">
+        <div class="lang-buttons" role="tablist" aria-label="Select language">
+            <button class="lang-btn" data-lang="fi" aria-pressed="false">🇫🇮 <span class="vis">Suomi</span></button>
+            <button class="lang-btn" data-lang="ar" aria-pressed="false">🇸🇦 <span class="vis">العربية</span></button>
+            <button class="lang-btn" data-lang="en" aria-pressed="false">🇬🇧 <span class="vis">English</span></button>
+        </div>
+    </div>
+</nav>
+
+<div class="hero">
+    <h1 data-i18n="hero.title">WEBGL DEMO</h1>
+    <p data-i18n="hero.desc">Easily display interactive 3D models on the web & in AR.</p>
+</div>
+
+<h2 class="section-title" data-i18n="section.title">3D MODELS</h2>
+
+<div class="models-section">
+
+    <!-- CARD 1 -->
+    <div class="card">
+           <img class="card-img" src="Screenshot 2025-11-25 022726.png" alt="Snowman screenshot">
+        <h3 data-i18n="card1.title">My Snowman</h3>
+        <p data-i18n="card1.desc">Simple snowman model.</p>
+        <a class="btn" href="https://users.metropolia.fi/~nihada/snow/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn.open">OPEN DEMO</span><span class="ext">↗</span></a>
+        <div class="more-desc" data-i18n="card1.long">Longer description for snow demo.</div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+           <img class="card-img" src="Screenshot 2025-11-25 022749.png" alt="ModelViewer AR screenshot">
+        <h3 data-i18n="card2.title">Ar model</h3>
+        <p data-i18n="card2.desc">Additional model with more details.</p>
+        <a class="btn" href="https://users.metropolia.fi/~nihada/model/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn.open">OPEN DEMO</span><span class="ext">↗</span></a>
+        <div class="more-desc" data-i18n="card2.long">Longer description for ModelViewer AR demo.</div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+           <img class="card-img" src="Screenshot 2025-11-25 022606.png" alt="Three.js screenshot">
+        <h3 data-i18n="card3.title">Threejs model</h3>
+        <p data-i18n="card3.desc">Different project using three.js.</p>
+        <a class="btn" href="https://users.metropolia.fi/~nihada/threejs/dist/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn.open">OPEN DEMO</span><span class="ext">↗</span></a>
+        <div class="more-desc" data-i18n="card3.long">Longer description for Three.js scene and VR features.</div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card">
+           <img class="card-img" src="Screenshot 2025-11-25 022624.png" alt="XR VR screenshot">
+        <h3 data-i18n="card4.title">XR / VR </h3>
+        <p data-i18n="card4.desc">Projects XR/VR collection.</p>
+        <a class="btn" href="https://users.metropolia.fi/~nihada/xr-vr4+5/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn.open">OPEN DEMO</span><span class="ext">↗</span></a>
+        <div class="more-desc" data-i18n="card4.long">Longer description for XR/VR collection.</div>
+    </div>
+
+        <!-- CARD 5 -->
+        <div class="card">
+            <img class="card-img" src="Screenshot 2025-11-25 023833.png" alt="Oma Maailma screenshot">
+            <h3 data-i18n="card5.title">oma maailma</h3>
+            <p data-i18n="card5.desc">Interactive three.js scene — Oma Maailma.</p>
+            <a class="btn" href="https://threejs96.netlify.app/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn.open">OPEN DEMO</span><span class="ext">↗</span></a>
+            <div class="more-desc" data-i18n="card5.long">Longer description for Oma Maailma three.js project.</div>
+        </div>
+
+</div>
+
+<!-- Map / Location -->
+<section class="map-section">
+    <h2 data-i18n="map.title">LOCATION — Metropolia</h2>
+    <div class="map-container card">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d495.3464070867109!2d24.757901445062533!3d60.22399599840254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x468df797cfe43cbb%3A0xb99a2c26d4df39ff!2sMetropolia%20Ammattikorkeakoulu%20-%20Karamalmin%20kampus!5e0!3m2!1sfi!2sfi!4v1764032195396!5m2!1sfi!2sfi" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <script src="script.js" defer></script>
+        </div>
+    </section>
+
+    <footer class="site-footer" role="contentinfo">&copy; 2025 My 3D Web Demos</footer>
+
+</body>
+</html>
