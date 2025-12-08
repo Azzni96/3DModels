@@ -15,20 +15,30 @@
     </div>
 
     <div class="nav-actions">
+      
         <div class="lang-buttons" role="tablist" aria-label="Select language">
             <button class="lang-btn" data-lang="fi" aria-pressed="false">🇫🇮 <span class="vis">Suomi</span></button>
             <button class="lang-btn" data-lang="ar" aria-pressed="false">🇸🇦 <span class="vis">العربية</span></button>
             <button class="lang-btn" data-lang="en" aria-pressed="false">🇬🇧 <span class="vis">English</span></button>
         </div>
+          <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" title="Dark Mode">🌙</button>
     </div>
 </nav>
 
-<div class="hero">
+<div class="hero" id="home">
     <h1 data-i18n="hero.title">WEBGL DEMO</h1>
     <p data-i18n="hero.desc">Easily display interactive 3D models on the web & in AR.</p>
+    <div class="live-clock">
+        <div id="clock-display">00:00:00</div>
+        <div id="date-display">DD/MM/YYYY</div>
+        <div class="clock-format-toggle">
+            <button id="format-24h" class="format-btn active" data-format="24h">24H</button>
+            <button id="format-12h" class="format-btn" data-format="12h">12H</button>
+        </div>
+    </div>
 </div>
 
-<h2 class="section-title" data-i18n="section.title">3D MODELS</h2>
+<h2 class="section-title" data-i18n="section.title" id="models">3D MODELS</h2>
 
 <div class="models-section">
 
@@ -77,10 +87,19 @@
             <div class="more-desc" data-i18n="card5.long">Longer description for Oma Maailma three.js project.</div>
         </div>
 
+    <!-- CARD 6 -->
+    <div class="card">
+        <img class="card-img" src="webglpeli.png" alt="3D Game screenshot">
+        <h3 data-i18n="card6.title">3D Game</h3>
+        <p data-i18n="card6.desc">Simple 3D game with cube collection and gameplay.</p>
+        <a class="btn" href="https://webglpeli.netlify.app/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn.open">OPEN DEMO</span><span class="ext">↗</span></a>
+        <div class="more-desc" data-i18n="card6.long">Longer description for 3D game.</div>
+    </div>
+
 </div>
 
 <!-- Map / Location -->
-<section class="map-section">
+<section class="map-section" id="location">
     <h2 data-i18n="map.title">LOCATION — Metropolia</h2>
     <div class="map-container card">
         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d495.3464070867109!2d24.757901445062533!3d60.22399599840254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x468df797cfe43cbb%3A0xb99a2c26d4df39ff!2sMetropolia%20Ammattikorkeakoulu%20-%20Karamalmin%20kampus!5e0!3m2!1sfi!2sfi!4v1764032195396!5m2!1sfi!2sfi" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
@@ -88,7 +107,33 @@
         </div>
     </section>
 
-    <footer class="site-footer" role="contentinfo">&copy; 2025 My 3D Web Demos</footer>
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 class="footer-title">WebGL Demos</h3>
+                <p class="footer-desc">Explore interactive 3D models and web experiences.</p>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-subtitle">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#models">3D Models</a></li>
+                    <li><a href="#location">Location</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-subtitle">Follow</h4>
+                <div class="footer-social">
+                    <a href="https://github.com/Azzni96" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">GitHub</a>
+                    <a href="https://www.linkedin.com/in/nihad-azzam-6b4747171/" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">LinkedIn</a>
+                    <a href="https://x.com/Nihadazzam1" target="_blank" rel="noopener noreferrer" class="social-link" title="X">X</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 My 3D Web Demos. All rights reserved.</p>
+        </div>
+    </footer>
 
 </body>
 </html>

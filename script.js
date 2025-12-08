@@ -23,6 +23,9 @@ const translations = {
         'card5.title': 'Oma Maailma',
         'card5.desc': 'Interaktiivinen three.js-kohtaus — Oma Maailma.',
         'card5.long': 'Oma Maailma -projekti: kokeile erikoisia efektejä ja kamera-asetuksia.' ,
+        'card6.title': '3D-Peli',
+        'card6.desc': 'Yksinkertainen 3D-peli, jossa liikutat kuutiota ja kerää punaisia kuutioita.',
+        'card6.long': 'Peli sisältää HUD-näytön, äänet, elämät, ajastimen, voittamisen ja häviämisen sekä aloitusvalikon. Liikuta kuutiota vasemmalle ja oikealle kerätäksesi putoavia punaisia kuutioita.',
         'map.title': 'SIJAINTI — Metropolia',
         'btn.open': 'AVAA DEMO'
     },
@@ -49,6 +52,9 @@ const translations = {
         'card5.title': 'Oma Maailma',
         'card5.desc': 'Interactive three.js scene — Oma Maailma.',
         'card5.long': 'Oma Maailma project: explore experimental effects and camera setups.',
+        'card6.title': '3D Game',
+        'card6.desc': 'Simple 3D game where you move a cube and collect falling red cubes.',
+        'card6.long': 'A game featuring HUD display, sound effects, lives, timer, win/lose conditions, and a start menu. Move your cube left and right to collect falling red cubes.',
         'btn.open': 'OPEN DEMO',
         'map.title': 'LOCATION — Metropolia'
     },
@@ -75,6 +81,9 @@ const translations = {
         'card5.title': 'Oma Maailma',
         'card5.desc': 'مشهد تفاعلي three.js — Oma Maailma.',
         'card5.long': 'مشروع Oma Maailma: استكشف مؤثرات تجريبية وإعدادات الكاميرا.',
+        'card6.title': 'لعبة ثلاثية الأبعاد',
+        'card6.desc': 'لعبة ثلاثية الأبعاد بسيطة حيث تحرك مكعبًا وتجمع مكعبات حمراء تسقط.',
+        'card6.long': 'لعبة تتضمن عرض واجهة المستخدم وتأثيرات صوتية وأرواح وعداد الوقت وشروط الفوز والخسارة وقائمة البداية. حرك مكعبك لليسار واليمين لجمع المكعبات الحمراء المتساقطة.',
         'btn.open': 'افتح العرض',
         'map.title': 'الموقع — Metropolia'
     }
@@ -115,3 +124,92 @@ setActiveLang(saved);
 langBtns.forEach(btn => {
     btn.addEventListener('click', () => setActiveLang(btn.getAttribute('data-lang')));
 });
+
+// Dark Mode Toggle
+const themeToggle = document.getElementById('theme-toggle');
+const savedTheme = localStorage.getItem('site-theme') || 'light';
+
+function setTheme(theme) {
+    localStorage.setItem('site-theme', theme);
+    if (theme === 'dark') {
+        document.body.classList.add('dark-mode');
+        themeToggle.textContent = '☀️';
+        themeToggle.title = 'Light Mode';
+    } else {
+        document.body.classList.remove('dark-mode');
+        themeToggle.textContent = '🌙';
+        themeToggle.title = 'Dark Mode';
+    }
+}
+
+// Set initial theme
+setTheme(savedTheme);
+
+// Toggle theme on button click
+if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+        const currentTheme = localStorage.getItem('site-theme') || 'light';
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        setTheme(newTheme);
+    });
+}
+
+// Live Clock function
+let clockFormat = '24h'; // Default format
+
+function updateClock() {
+    const now = new Date();
+    let hours = now.getHours();
+    const minutes = String(now.getMinutes()).padStart(2, '0');
+    const seconds = String(now.getSeconds()).padStart(2, '0');
+    
+    let timeString;
+    if (clockFormat === '24h') {
+        timeString = `${String(hours).padStart(2, '0')}:${minutes}:${seconds}`;
+    } else {
+        const ampm = hours >= 12 ? 'PM' : 'AM';
+        hours = hours % 12;
+        hours = hours ? hours : 12;
+        timeString = `${String(hours).padStart(2, '0')}:${minutes}:${seconds} ${ampm}`;
+    }
+    
+    const clockDisplay = document.getElementById('clock-display');
+    if (clockDisplay) {
+        clockDisplay.textContent = timeString;
+    }
+    
+    // Update date
+    const day = String(now.getDate()).padStart(2, '0');
+    const month = String(now.getMonth() + 1).padStart(2, '0');
+    const year = now.getFullYear();
+    const dateString = `${day}/${month}/${year}`;
+    
+    const dateDisplay = document.getElementById('date-display');
+    if (dateDisplay) {
+        dateDisplay.textContent = dateString;
+    }
+}
+
+// Format button listeners
+const format24h = document.getElementById('format-24h');
+const format12h = document.getElementById('format-12h');
+
+if (format24h && format12h) {
+    format24h.addEventListener('click', () => {
+        clockFormat = '24h';
+        format24h.classList.add('active');
+        format12h.classList.remove('active');
+        updateClock();
+    });
+
+    format12h.addEventListener('click', () => {
+        clockFormat = '12h';
+        format12h.classList.add('active');
+        format24h.classList.remove('active');
+        updateClock();
+    });
+}
+
+// Update clock immediately and then every second
+updateClock();
+setInterval(updateClock, 1000);
