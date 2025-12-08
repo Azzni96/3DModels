@@ -27,7 +27,15 @@ const translations = {
         'card6.desc': 'Yksinkertainen 3D-peli, jossa liikutat kuutiota ja kerää punaisia kuutioita.',
         'card6.long': 'Peli sisältää HUD-näytön, äänet, elämät, ajastimen, voittamisen ja häviämisen sekä aloitusvalikon. Liikuta kuutiota vasemmalle ja oikealle kerätäksesi putoavia punaisia kuutioita.',
         'map.title': 'SIJAINTI — Metropolia',
-        'btn.open': 'AVAA DEMO'
+        'btn.open': 'AVAA DEMO',
+        'footer.title': 'WebGL-Demot',
+        'footer.desc': 'Tutustu interaktiivisiin 3D-malleihin ja web-kokemuksiin.',
+        'footer.links': 'Pikalinkit',
+        'footer.home': 'Koti',
+        'footer.models': '3D-Mallit',
+        'footer.location': 'Sijainti',
+        'footer.follow': 'Seuraa',
+        'footer.copyright': '© 2025 My 3D Web Demos. Kaikki oikeudet pidätetään.'
     },
     en: {
         'nav.home': 'HOME',
@@ -56,7 +64,15 @@ const translations = {
         'card6.desc': 'Simple 3D game where you move a cube and collect falling red cubes.',
         'card6.long': 'A game featuring HUD display, sound effects, lives, timer, win/lose conditions, and a start menu. Move your cube left and right to collect falling red cubes.',
         'btn.open': 'OPEN DEMO',
-        'map.title': 'LOCATION — Metropolia'
+        'map.title': 'LOCATION — Metropolia',
+        'footer.title': 'WebGL Demos',
+        'footer.desc': 'Explore interactive 3D models and web experiences.',
+        'footer.links': 'Quick Links',
+        'footer.home': 'Home',
+        'footer.models': '3D Models',
+        'footer.location': 'Location',
+        'footer.follow': 'Follow',
+        'footer.copyright': '© 2025 My 3D Web Demos. All rights reserved.'
     },
     ar: {
         'nav.home': 'الرئيسية',
@@ -85,7 +101,15 @@ const translations = {
         'card6.desc': 'لعبة ثلاثية الأبعاد بسيطة حيث تحرك مكعبًا وتجمع مكعبات حمراء تسقط.',
         'card6.long': 'لعبة تتضمن عرض واجهة المستخدم وتأثيرات صوتية وأرواح وعداد الوقت وشروط الفوز والخسارة وقائمة البداية. حرك مكعبك لليسار واليمين لجمع المكعبات الحمراء المتساقطة.',
         'btn.open': 'افتح العرض',
-        'map.title': 'الموقع — Metropolia'
+        'map.title': 'الموقع — Metropolia',
+        'footer.title': 'عروض WebGL',
+        'footer.desc': 'استكشف نماذج ثلاثية الأبعاد تفاعلية وتجارب الويب.',
+        'footer.links': 'روابط سريعة',
+        'footer.home': 'الرئيسية',
+        'footer.models': 'نماذج ثلاثية الأبعاد',
+        'footer.location': 'الموقع',
+        'footer.follow': 'تابعنا',
+        'footer.copyright': '© 2025 My 3D Web Demos. جميع الحقوق محفوظة.'
     }
 };
 
